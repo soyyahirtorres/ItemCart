@@ -13,9 +13,6 @@ const itemsInCart: ItemInCart[] = [
 ]
 
 export function FirstStepsApp() {
-
-
-
     return (
         <>
 
@@ -28,23 +25,10 @@ export function FirstStepsApp() {
             }
 
 
-
-
-
-
-
-
-
-
-
             {     /*   <h1>Carrito de compras</h1>
             <ItemCounter name="Nintendo" quantity={2} />
             <ItemCounter name="Smash 2" quantity={1} />
             <ItemCounter name="Plantas Vs Zombies" quantity={5} />*/}
-
-
-
-
 
         </>
     )

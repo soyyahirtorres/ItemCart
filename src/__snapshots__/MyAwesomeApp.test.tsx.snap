@@ -1,0 +1,49 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MyAwesomeApp > Should match snapshot 1`] = `
+<div>
+  <div
+    data-testid="SnapSHot"
+  >
+    <h1
+      data-testid="firstLabel"
+    >
+      Yahir
+    </h1>
+    <h3>
+      Torres Gervacio
+    </h3>
+    <p>
+      Free, Carlos Duarte
+    </p>
+    <p
+      style="background-color: red; border-radius: 10px; padding: 10px; margin-top: 20px;"
+    >
+      {"code":"ABC-123","country":"Canada"}
+    </p>
+  </div>
+</div>
+`;
+
+exports[`MyAwesomeApp > Should match snapshots  -screen 1`] = `
+<div
+  data-testid="SnapSHot"
+>
+  <h1
+    data-testid="firstLabel"
+  >
+    Yahir
+  </h1>
+  <h3>
+    Torres Gervacio
+  </h3>
+  <p>
+    Free, Carlos Duarte
+  </p>
+  <p
+    style="background-color: red; border-radius: 10px; padding: 10px; margin-top: 20px;"
+  >
+    {"code":"ABC-123","country":"Canada"}
+  </p>
+</div>
+`;

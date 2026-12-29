@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 
+
 const name = "Yahir";
 const lastName = "Torres Gervacio";
 
@@ -21,8 +22,8 @@ export function MyAwesomeApp() {
 
 
     return (
-        <>
-            <h1>{name}</h1>
+        <div data-testid='SnapSHot'>
+            <h1 data-testid="firstLabel">{name}</h1>
             <h3>{lastName}</h3>
 
 
@@ -30,6 +31,6 @@ export function MyAwesomeApp() {
 
             <p style={myStyle}
             >{JSON.stringify(address)}</p>
-        </>
+        </div>
     )
 }
